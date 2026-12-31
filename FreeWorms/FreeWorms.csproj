@@ -43,54 +43,74 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Animation\Animation.cs" />
-    <Compile Include="Animation\Effect.cs" />
     <Compile Include="Animation\Particle.cs" />
-    <Compile Include="Animation\Sprite.cs" />
     <Compile Include="ContentManager\AnimManager.cs" />
     <Compile Include="ContentManager\DIRManager.cs" />
-    <Compile Include="ContentManager\EffectManager.cs" />
     <Compile Include="ContentManager\GameContent.cs" />
     <Compile Include="ContentManager\ImageManager.cs" />
     <Compile Include="ContentManager\SpriteManager.cs" />
-    <Compile Include="Data\Player.cs" />
-    <Compile Include="Data\Team.cs" />
-    <Compile Include="Data\Worm.cs" />
-    <Compile Include="Environment\Boundary.cs" />
-    <Compile Include="Environment\Explosion.cs" />
-    <Compile Include="Environment\Map.cs" />
+    <Compile Include="Core\Assets.cs" />
+    <Compile Include="Core\Camera.cs" />
+    <Compile Include="Core\Clock.cs" />
+    <Compile Include="Core\Input.cs" />
+    <Compile Include="Core\PixelFont.cs" />
+    <Compile Include="Core\Sprite.cs" />
+    <Compile Include="Core\Sprites.cs" />
+    <Compile Include="Core\Utilities.cs" />
+    <Compile Include="Core\VideoManager.cs" />
+    <Compile Include="Effects\Effects.cs" />
+    <Compile Include="ContentManager\GameStateManager.cs" />
+    <Compile Include="Entities\Player.cs" />
+    <Compile Include="Entities\Target.cs" />
+    <Compile Include="Entities\Team.cs" />
+    <Compile Include="Entities\Worm.cs" />
+    <Compile Include="ContentManager\WormManager.cs" />
+    <Compile Include="Environment\Maps.cs" />
     <Compile Include="Environment\Terrain.cs" />
-    <Compile Include="Environment\TerrainBlock.cs" />
-    <Compile Include="Game.cs" />
-    <Compile Include="GameManager\AnimState.cs" />
-    <Compile Include="GameManager\GameState.cs" />
-    <Compile Include="GameManager\MapState.cs" />
-    <Compile Include="GameManager\WormState.cs" />
+    <Compile Include="Environment\TerrainBoundary.cs" />
+    <Compile Include="Environment\Waves.cs" />
+    <Compile Include="GameSession.cs" />
+    <Compile Include="Global.cs" />
+    <Compile Include="Hud.cs" />
+    <Compile Include="Physics\Physics.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="ScreenManager\GameScreen.cs" />
-    <Compile Include="ScreenManager\InputState.cs" />
-    <Compile Include="ScreenManager\MenuButton.cs" />
-    <Compile Include="ScreenManager\MenuEntry.cs" />
-    <Compile Include="ScreenManager\MenuScreen.cs" />
-    <Compile Include="ScreenManager\MouseGestureType.cs" />
-    <Compile Include="ScreenManager\PlayerIndexEventArgs.cs" />
-    <Compile Include="ScreenManager\ScreenManager.cs" />
+    <Compile Include="Screens\AudioOptionsScreen.cs" />
     <Compile Include="Screens\BackgroundScreen.cs" />
-    <Compile Include="Screens\GameMenuScreen.cs" />
+    <Compile Include="Screens\ControlsScreen.cs" />
+    <Compile Include="Screens\GameOptionsScreen.cs" />
     <Compile Include="Screens\GameplayScreen.cs" />
+    <Compile Include="Screens\GameScreen.cs" />
+    <Compile Include="Screens\InputState.cs" />
     <Compile Include="Screens\LoadingScreen.cs" />
     <Compile Include="Screens\MainMenuScreen.cs" />
+    <Compile Include="Screens\MenuEntry.cs" />
+    <Compile Include="Screens\MenuScreen.cs" />
+    <Compile Include="Screens\MessageBoxScreen.cs" />
+    <Compile Include="Screens\OptionEntry.cs" />
     <Compile Include="Screens\OptionsMenuScreen.cs" />
-    <Compile Include="System\Camera.cs" />
-    <Compile Include="System\GameType.cs" />
-    <Compile Include="System\Global.cs" />
-    <Compile Include="System\Physics.cs" />
-    <Compile Include="System\Utils.cs" />
+    <Compile Include="Screens\PauseMenuScreen.cs" />
+    <Compile Include="Screens\ScreenManager.cs" />
+    <Compile Include="Screens\VideoConfirmScreen.cs" />
+    <Compile Include="Screens\VideoOptionsScreen.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="Weapons\BaseWeapon.cs" />
+    <Compile Include="Weapons\Drill.cs" />
+    <Compile Include="Weapons\JetPack.cs" />
+    <Compile Include="Weapons\LandMine.cs" />
+    <Compile Include="Weapons\Minigun.cs" />
+    <Compile Include="Weapons\NinjaRope.cs" />
+    <Compile Include="Weapons\ProjectileWeapon.cs" />
+    <Compile Include="Weapons\RayWeapon.cs" />
+    <Compile Include="Weapons\Shotgun.cs" />
+    <Compile Include="Weapons\ThrowableWeapon.cs" />
+    <Compile Include="Weapons\WeaponManager.cs" />
+    <Compile Include="WormsGame.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="MonoGame.Framework, Version=3.6.0.1625, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>Dependencies\MonoGame.Framework.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\..\Program Files (x86)\MonoGame\v3.0\Assemblies\DesktopGL\MonoGame.Framework.dll</HintPath>
     </Reference>
     <Reference Include="System.Drawing" />
     <Reference Include="System" />

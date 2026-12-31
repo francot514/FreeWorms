@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using Gamelib.Common;
-using FreeWorms.Environment;
 using FarseerPhysics.Dynamics;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
+using WormsMonoGame;
 
 namespace FreeWorms.ContentManager
 {
@@ -14,7 +14,7 @@ namespace FreeWorms.ContentManager
     {
 
         public DIRManager DIRManager;
-        public EffectManager EffectManager;
+        public EffectsManager EffectManager;
         public ImageManager ImageManager;
 
 
@@ -22,7 +22,7 @@ namespace FreeWorms.ContentManager
         public GameContent(GraphicsDevice graphics)
         {
             DIRManager = new DIRManager();
-            EffectManager = new EffectManager();
+            EffectManager = new EffectsManager();
             ImageManager = new ImageManager(graphics);
             AnimManager.Config(DIRManager);
 

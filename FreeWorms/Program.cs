@@ -14,7 +14,7 @@ namespace FreeWorms
         [STAThread]
         static void Main()
         {
-            using (var game = new WormsGame())
+            using (var game = new WormsMonoGame.WormsGame())
                 game.Run();
         }
     }
